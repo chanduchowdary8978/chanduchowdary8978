@@ -268,7 +268,64 @@ The benchmark also shows why GPU acceleration is not automatic: for the smallest
 
 ---
 
-## 04 / Technical toolkit
+## 04 / AI toolchain — tools used in real projects
+
+These are not a generic list of tools I have heard of. Each group below is mapped to a project where it has a defined role in the implementation.
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/NVIDIA_Nemotron-LLM%20%26%20Vision-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA Nemotron"/>
+<img src="https://img.shields.io/badge/OpenAI-Embeddings%20%26%20Audio-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI"/>
+<img src="https://img.shields.io/badge/LangGraph-Agent%20Workflows-1C3C3C?style=for-the-badge" alt="LangGraph"/>
+<img src="https://img.shields.io/badge/Qdrant-Vector%20Search-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant"/>
+<img src="https://img.shields.io/badge/Pinecone-Vector%20Database-000000?style=for-the-badge" alt="Pinecone"/>
+<img src="https://img.shields.io/badge/Tavily-Web%20Search-4B6BFB?style=for-the-badge" alt="Tavily"/>
+<img src="https://img.shields.io/badge/Amazon_S3-Object%20Storage-569A31?style=for-the-badge&logo=amazons3&logoColor=white" alt="Amazon S3"/>
+<img src="https://img.shields.io/badge/FastAPI-Serving-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/PyTorch-Model%20Training-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
+
+</div>
+
+| Tool / platform | How it is used | Project |
+|---|---|---|
+| **NVIDIA Nemotron** | Primary LLM for grounded response generation; NVIDIA vision model for image observation | ChanduRAGSearcher; Chandu MediGuide Agent |
+| **OpenAI API** | `text-embedding-3-small` embeddings, fallback chat generation, Whisper transcription and text-to-speech | ChanduRAGSearcher; Chandu MediGuide Agent |
+| **LangGraph** | Stateful workflow orchestration, retrieval routing, generation and checkpointing | ChanduRAGSearcher; Chandu MediGuide Agent |
+| **Qdrant Cloud** | Dense-vector indexing and similarity retrieval with tenant/owner/group filters | ChanduRAGSearcher |
+| **Pinecone** | Medical-PDF vector index and semantic retrieval | Chandu MediGuide Agent |
+| **Tavily** | Live web search when the medical-PDF retrieval path needs current or additional evidence | Chandu MediGuide Agent |
+| **Amazon S3** | Original document storage with presigned upload flow | ChanduRAGSearcher |
+| **PostgreSQL** | Document metadata, processing state, audit records, feedback and conversation history | ChanduRAGSearcher |
+| **SQLite / LangGraph SqliteSaver** | Conversation-thread checkpoint persistence | Chandu MediGuide Agent |
+| **FastAPI** | Application APIs, upload/chat endpoints, model serving and speech endpoints | RAGSearcher; MediGuide; Distributed Fraud Detection |
+| **GlassFlow RIUS** | Optional workflow tracing integration; content capture disabled | ChanduRAGSearcher |
+| **PyTorch** | Model training and LocalSGD experiment workflows | Distributed Fraud Detection; AdaLocalSGD |
+
+### How the tools connect
+
+```mermaid
+flowchart LR
+    USER["User / Documents"] --> API["FastAPI"]
+    API --> ORCH["LangGraph"]
+    ORCH --> RET["Retrieval"]
+    RET --> Q["Qdrant / Pinecone"]
+    RET --> EMB["OpenAI Embeddings"]
+    ORCH --> SEARCH["Tavily Search"]
+    ORCH --> LLM["NVIDIA Nemotron"]
+    LLM -. "Fallback" .-> OA["OpenAI"]
+    ORCH --> STATE["PostgreSQL / SQLite"]
+    LLM --> ANSWER["Grounded response"]
+    SEARCH --> ANSWER
+    Q --> ANSWER
+    EMB --> Q
+    ANSWER --> USER
+```
+
+<sub>Tool names are shown only where they are documented in the corresponding project README. NVIDIA and OpenAI model identifiers are configurable; service availability depends on the configured API account and model access.</sub>
+
+---
+
+## 05 / Technical toolkit
 
 <div align="center">
 
@@ -286,14 +343,14 @@ The benchmark also shows why GPU acceleration is not automatic: for the smallest
 | Systems | C++20, CUDA, Docker, Linux, CMake, pybind11 |
 | Optimization | Gradient methods, Newton and quasi-Newton methods, LocalSGD, federated optimization |
 
-## 05 / More work
+## 06 / More work
 
 - [Working on Gradients of ML](https://github.com/chanduchowdary8978/Working-On-Gradients-of-ML) — notebook series on gradient, constrained, proximal, Newton, quasi-Newton and adaptive optimization methods.
 - [Convex Optimization — Math Essentials for Linear Models](https://github.com/chanduchowdary8978/Convex-Optimization-Math-Essentials-for-Linear-Models) — optimization experiments for linear/logistic models, regularization and feature engineering.
 - [Hyperparameter Optimization Playground](https://github.com/chanduchowdary8978/HyperParameter-Optimisation) — Streamlit interface for model selection, tuning and visualization.
 - [LSTM Weather Prediction](https://github.com/chanduchowdary8978/LSTM-Weather-Prediction) — time-series forecasting with LSTM networks.
 
-## 06 / Education
+## 07 / Education
 
 **M.Tech — Mathematics and Computing**  
 National Institute of Technology, Jalandhar · 2025–2027 (expected)
@@ -306,7 +363,7 @@ All India Rank: 8074
 
 ---
 
-## 07 / Engineering approach
+## 08 / Engineering approach
 
 I optimize for systems that can be inspected, tested, and improved — not screenshots that only look convincing.
 
