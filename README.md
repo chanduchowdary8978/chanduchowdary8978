@@ -209,3 +209,13 @@ Compares synchronization strategies across IID / Non-IID settings, with multi-se
 <a href="https://www.linkedin.com/in/chandu-chowdary-bondu/">LINKEDIN</a> &nbsp;·&nbsp; <a href="mailto:chanduchowdary8978@gmail.com">EMAIL</a> &nbsp;·&nbsp; <a href="https://github.com/chanduchowdary8978">GITHUB</a>
 
 </div>
+
+---
+
+## Measurement notes
+
+The headline numbers above refer to specific recorded experiment configurations, not universal performance guarantees. In CppML, the 3.25× CUDA figure and 13.63× small-matrix QR figure refer to the benchmark table in that repository. A separate profiled CUDA run recorded 3.624× for an 8,192 × 32, 20-epoch workload (13.795 ms CPU vs 3.806 ms CUDA); keep the two runs distinct rather than combining their timings. CUDA can be slower for small workloads because launch and transfer overhead dominate.
+
+AdaLocalSGD's communication-round comparison comes from four simulated workers in one process; it is not a measurement of physical multi-node network traffic. Distributed Fraud Detection likewise models worker and network behavior in a single process, and the classification metrics shown for that project belong to its centralized baseline. Thermal regression metrics apply to the recorded telemetry test split only.
+
+The linked project READMEs document each project's assumptions, evaluation protocol, limitations, and reproduction steps. Please consult those details before interpreting or comparing results.
