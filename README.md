@@ -180,7 +180,7 @@ Compares synchronization strategies across IID / Non-IID settings, with multi-se
 
 ## FOUNDATION
 
-**M.Tech — Mathematics & Computing** · NIT Jalandhar · 2025–2027 (expected)  
+**M.Tech — Mathematics & Computing** · NIT Jalandhar · 2025–2027 (expected) · **Current CGPA: 7.96/10**  
 **Machine Learning Internship** · ISRO — SDSC SHAR  
 **GATE 2026** · AIR 8074
 
