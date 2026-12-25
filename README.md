@@ -1,132 +1,312 @@
-<!-- GitHub profile README | Chandu Chowdary -->
+<!-- Profile README: evidence-first, visual portfolio -->
 
 <div align="center">
 
-# Chandu Chowdary
+<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:111827,50:1d4ed8,100:06b6d4&text=CHANDU%20CHOWDARY&fontColor=ffffff&fontSize=42&fontAlignY=48&desc=AI%20ENGINEERING%20%7C%20ML%20SYSTEMS%20%7C%20FORWARD%20DEPLOYED%20ENGINEERING&descAlignY=72&descSize=13" width="100%" alt="Chandu Chowdary — AI Engineering, ML Systems and Forward Deployed Engineering"/>
 
-### AI Engineer · Forward Deployed Engineer · ML Systems
+<a href="https://www.linkedin.com/in/chandu-chowdary-bondu/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:chanduchowdary8978@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://chanduchowdary8978.github.io/Chandu_Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Explore-111827?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
 
-**I build AI systems that connect models, data, software, and real-world workflows.**
+**AI Engineer · Applied ML · ML Systems · Forward Deployed Engineer**
 
-Designing, integrating, evaluating, and optimizing intelligent applications — from LLM-powered products and retrieval systems to GPU-aware machine learning and distributed training.
-
-[Portfolio](https://chanduchowdary8978.github.io/BonduChandu/) · [LinkedIn](https://www.linkedin.com/in/chandu-chowdary-bondu/) · [Email](mailto:chanduchowdary8978@gmail.com)
+*I take problems from data and model design to integrated, observable, working software.*
 
 </div>
 
 ---
 
-## About
+## 01 / Engineering profile
 
-I am a postgraduate student in **Mathematics and Computing at NIT Jalandhar**, with experience and project work spanning applied AI, machine learning, software engineering, and performance-oriented computing.
+I am pursuing an **M.Tech in Mathematics and Computing at NIT Jalandhar**. My work combines applied machine learning, LLM application engineering, backend development, and performance-aware computing.
 
-My work sits at the intersection of **AI engineering and systems engineering**. I enjoy taking a problem from its underlying requirements through data and model selection, application architecture, API and infrastructure integration, evaluation, and debugging.
+I am most interested in the complete engineering path:
 
-I build with both the model layer and the surrounding system in mind:
+**Understand the problem → design the system → integrate models and data → evaluate behavior → deploy → observe → improve.**
 
-- **AI application engineering:** LLM workflows, RAG pipelines, agents, multimodal interaction, model and tool integration.
-- **Applied machine learning:** predictive modeling, feature engineering, calibration, uncertainty estimation, evaluation, and decision policies.
-- **ML systems and infrastructure:** distributed-training experiments, communication-cost analysis, model serving, telemetry, and reproducible benchmarks.
-- **Performance engineering:** C++20, CUDA, CPU/GPU execution, numerical algorithms, and workload-aware optimization.
+That is the overlap I am targeting across **AI Engineer** and **Forward Deployed Engineer (FDE)** roles.
 
-I am particularly interested in roles where engineering does not stop at a model or a prototype — where the work involves understanding a real problem, integrating the right systems, shipping a usable solution, and improving it from measured behavior and feedback.
-
-## What I bring to AI Engineer and FDE roles
-
-| Capability | How I apply it |
+| AI engineering | Forward deployed engineering |
 |---|---|
-| Problem-to-product execution | Translate a problem into a working pipeline or application, then validate the complete flow. |
-| LLM and agent integration | Build retrieval, orchestration, tool-routing, provider fallback, and multimodal application workflows. |
-| Backend and data integration | Connect APIs, relational databases, vector stores, object storage, and background processing. |
-| Model quality and evaluation | Use appropriate metrics, validation, calibration, threshold selection, robustness checks, and error analysis. |
-| Systems-level debugging | Investigate data, application, model, runtime, and performance issues across the stack. |
-| Performance awareness | Reason about compute, memory, synchronization, CPU/GPU trade-offs, and execution overhead. |
-| Technical communication | Document architecture, assumptions, limitations, experiments, and operational steps. |
+| RAG, LLM workflows, agents and multimodal applications | Translate ambiguous requirements into technical workflows |
+| Model selection, prompting, retrieval and evaluation | Integrate APIs, databases, cloud services and existing systems |
+| FastAPI services and model-provider routing | Debug across data, application, model and infrastructure layers |
+| Calibration, uncertainty and robustness analysis | Validate the solution with measurable behavior and clear trade-offs |
 
-## Selected engineering work
+## 02 / Evidence, not adjectives
 
-### AI applications, agents, and retrieval systems
+These are measured results documented in the linked repositories. They are project-specific benchmarks, not universal performance claims.
 
-**[ChanduRAGSearcher](https://github.com/chanduchowdary8978/ChanduRAGSearcher)**  
-An end-to-end document-grounded RAG application built with **FastAPI, LangGraph, Qdrant Cloud, PostgreSQL, Amazon S3, and NVIDIA Nemotron**. Implements document upload and ingestion, extraction and chunking, embeddings, vector retrieval, tenant/owner/group filtering, conversation persistence, provider fallback, guardrails, audit records, and operational status. The ingestion pipeline currently uses FastAPI background tasks rather than a separate durable worker service.
-
-**[Chandu MediGuide Agent](https://github.com/chanduchowdary8978/Chandu-MediGuide-Agent)**  
-A multimodal assistant prototype combining **LangGraph, FastAPI, Pinecone, NVIDIA Nemotron, OpenAI, and Tavily**. Integrates PDF retrieval, web search, image observation, speech transcription, and text-to-speech in a single application workflow. It is an educational prototype, not a medical diagnostic system.
-
-### Machine learning systems and optimization
-
-**[Distributed Fraud Detection using LocalSGD](https://github.com/chanduchowdary8978/Distributed-Fraud-Detection-using-LocalSGD-PyTorch)**  
-A PyTorch system that studies communication-efficient fraud-model training across five simulated data-center workers. Includes centralized and LocalSGD training, configurable synchronization intervals, network-topology and latency simulation, communication-cost analysis, experiment automation, system telemetry, FastAPI serving, and Docker. The workers and network are simulated; this is not a physical multi-node deployment.
-
-**[AdaLocalSGD — Communication-Efficient Distributed Training](https://github.com/chanduchowdary8978/AdaLocalSGD-Communication-Efficient-Distributed-Training)**  
-A research framework comparing fixed and adaptive Local SGD with federated optimization baselines across IID and Non-IID partitions. Supports CIFAR-10, CIFAR-100, TinyImageNet, ResNet models, multi-seed experiments, communication/timing telemetry, statistical comparisons, and reproducible result plots. Worker partitions run within one training process; communication rounds are algorithmic synchronization counts, not measured network traffic.
-
-**[CppML](https://github.com/chanduchowdary8978/CppML)**  
-A C++20 numerical computing and machine-learning library with **CPU and CUDA backends** and Python bindings through pybind11. Implements matrix/vector operations, batch-gradient-descent linear regression, Householder QR least-squares solving, a Jacobi-based pseudoinverse, and evaluation metrics. Includes CPU/CUDA and Scikit-learn benchmarks, tests, and workload-dependent backend comparisons.
-
-### Applied ML, reliability, and decision systems
-
-**[Performance-Aware Thermal Throttling Prediction](https://github.com/chanduchowdary8978/Performance-Aware-Thermal-Throttling-Prediction-using-System-Telemetry)**  
-Uses HWiNFO system telemetry to predict CPU thermal throttling and CPU package temperature. Builds lag, rolling-window, and trend features to model delayed thermal behavior. The documented regression result is approximately **0.73 °C MAE** and **1.53 °C RMSE** on the reported test setup.
-
-**[Uncertainty-Aware Cardiovascular Risk Decision System](https://github.com/chanduchowdary8978/Uncertainty-Aware-Cardiovascular-Risk-Decision-System)**  
-An applied ML pipeline that goes beyond classification scores: probability calibration, bootstrap uncertainty estimation, cost-sensitive threshold selection, robustness checks, and risk-tier decision policies. The project reports an ROC-AUC of approximately 0.80 and documents dataset and modeling limitations.
-
-**[Diabetes Risk Prediction](https://github.com/chanduchowdary8978/Diabetes-Risk-Prediction)**  
-A structured-data ML pipeline covering class imbalance, feature engineering, Optuna tuning, PR-AUC-oriented evaluation, probability calibration, threshold selection, SHAP interpretation, subgroup analysis, and robustness checks. The reported XGBoost results are approximately 0.81 ROC-AUC and 0.44 PR-AUC.
-
-### Mathematical foundations and optimization
-
-**[Working on Gradients of ML](https://github.com/chanduchowdary8978/Working-On-Gradients-of-ML)**  
-A notebook collection exploring optimization methods used in machine learning, including gradient descent variants, line search, constrained and proximal methods, Newton and quasi-Newton methods, and adaptive/variance-reduced optimizers.
-
-**[Convex Optimization — Math Essentials for Linear Models](https://github.com/chanduchowdary8978/Convex-Optimization-Math-Essentials-for-Linear-Models)**  
-Hands-on experiments with linear and logistic regression, batch and mini-batch gradient methods, regularization, polynomial features, and model evaluation. Includes comparisons across optimization approaches and analysis of underfitting and generalization.
-
-## Experience and education
-
-- **M.Tech, Mathematics and Computing — NIT Jalandhar** · 2025–2027 (expected)
-- **Machine Learning Internship — ISRO, SDSC SHAR**
-- **GATE 2026 — All India Rank 8074**
-
-My academic background supports the mathematical side of machine learning, while my projects focus on translating those ideas into software, experiments, and end-to-end systems.
-
-## Technical toolkit
-
-| Area | Technologies and concepts |
+| Project | Evidence from the repository |
 |---|---|
-| Programming | Python, C++20, C, SQL, R |
-| AI and ML | PyTorch, scikit-learn, XGBoost, LightGBM, TensorFlow/Keras |
-| LLM application engineering | LangChain, LangGraph, RAG, embeddings, vector retrieval, tool orchestration, multimodal workflows |
-| Model evaluation | Cross-validation, PR-AUC, ROC-AUC, calibration, uncertainty, threshold optimization, SHAP, robustness analysis |
-| Backend and APIs | FastAPI, REST APIs, Uvicorn |
-| Data and storage | PostgreSQL, SQLite, Qdrant, Pinecone, Amazon S3 |
-| Infrastructure | Docker, Docker Compose, Linux, Git, background processing |
-| GPU and performance | CUDA, CPU/GPU benchmarking, numerical computing, profiling, execution trade-offs |
-| ML systems | LocalSGD, federated optimization methods, synchronization analysis, telemetry, reproducible experiments |
-| Optimization | Convex optimization, gradient methods, Newton methods, quasi-Newton methods, adaptive optimizers |
+| **CppML — CUDA backend** | Up to **3.25×** CUDA speedup over CPU for the documented 8,192 × 32 workload; GPU is slower on small workloads because launch/transfer overhead dominates. |
+| **CppML — QR least squares** | **13.63×** faster than the documented Scikit-learn comparison at 256 × 8; Scikit-learn is faster on larger tested matrices. |
+| **AdaLocalSGD** | On CIFAR-10 / ResNet-18 / 4 simulated IID workers / 5 seeds: AdaLocalSGD used **435.4** mean communication rounds versus **1,960** for Local SGD K=5, with **84.374%** versus **84.594%** mean accuracy. |
+| **Thermal prediction** | CPU temperature regression reports **0.73 °C MAE**, **1.53 °C RMSE**, and **R² ≈ 0.355** on the documented test setup. |
+| **Cardiovascular risk modeling** | Reports approximately **0.80 ROC-AUC**, with calibration, bootstrap uncertainty and cost-sensitive decision analysis. |
+| **Diabetes risk modeling** | Reports approximately **0.81 ROC-AUC** and **0.44 PR-AUC**, with imbalance-aware evaluation and threshold selection. |
 
-## Current interests
+<sub>Reproducibility matters: read each repository's README for dataset, split, hardware, simulation assumptions and limitations before comparing these numbers.</sub>
 
-- Building dependable LLM applications and agentic workflows.
-- Turning ambiguous operational or business requirements into integrated AI solutions.
-- RAG quality, retrieval evaluation, access control, and observability.
-- Model evaluation under uncertainty, imbalance, and distribution shift.
-- Efficient training and inference across CPU and GPU systems.
-- Distributed optimization and communication-performance trade-offs.
+---
 
-## Open to
+## 03 / Selected systems — architecture and implementation
 
-**AI Engineer · Applied AI Engineer · LLM Engineer · Machine Learning Engineer · Forward Deployed Engineer · AI Solutions Engineer**
+### A. ChanduRAGSearcher — document intelligence system
 
-I am interested in teams that value end-to-end ownership: understanding the problem, working closely with users and engineers, integrating systems, measuring outcomes, and iterating toward a reliable solution.
+**FastAPI · LangGraph · Qdrant · PostgreSQL · Amazon S3 · NVIDIA Nemotron**
+
+A document-grounded RAG application with ingestion, retrieval, tenant-aware access filters, conversation persistence, provider fallback, guardrails and audit records.
+
+```mermaid
+flowchart LR
+    U["User / Browser"] --> API["FastAPI"]
+    API --> S3[("Amazon S3<br/>Original files")]
+    API --> PG[("PostgreSQL<br/>Metadata / state")]
+    S3 --> ING["Ingestion<br/>Extract → Chunk"]
+    ING --> EMB["Embedding model"]
+    EMB --> Q[("Qdrant<br/>Vector index")]
+    U --> CHAT["Chat request"]
+    CHAT --> G["LangGraph workflow"]
+    G --> ACL["Tenant / owner / group filters"]
+    ACL --> Q
+    Q --> CTX["Retrieved context"]
+    CTX --> LLM["NVIDIA Nemotron"]
+    LLM -. "Provider failure" .-> FB["OpenAI fallback"]
+    LLM --> OUT["Grounded answer"]
+    FB --> OUT
+    OUT --> U
+    G <--> PG
+```
+
+**Engineering details**
+- PDF, DOCX, TXT and Markdown ingestion.
+- Presigned S3 uploads, extraction, chunking and embedding.
+- Qdrant retrieval with tenant, owner and group filters.
+- LangGraph orchestration, PostgreSQL conversation state and audit events.
+- Primary/fallback model routing and deterministic guardrails.
+
+**Implementation boundary:** ingestion currently runs through FastAPI background tasks, not a separate durable worker service.
+
+[Repository and implementation](https://github.com/chanduchowdary8978/ChanduRAGSearcher)
+
+### B. Chandu MediGuide Agent — multimodal agent workflow
+
+**LangGraph · FastAPI · Pinecone · NVIDIA Nemotron · OpenAI · Tavily**
+
+A prototype combining PDF retrieval, web search, image observation and voice interaction in one assistant workflow.
+
+```mermaid
+flowchart TD
+    U["User"] --> UI["Web interface"]
+    UI --> API["FastAPI"]
+    API --> ROUTER["LangGraph router"]
+    ROUTER --> PDF["PDF retrieval"]
+    PDF --> VDB[("Pinecone")]
+    ROUTER --> WEB["Tavily web search"]
+    ROUTER --> IMG["Image observation"]
+    ROUTER --> VOICE["Whisper transcription"]
+    VDB --> CTX["Evidence/context"]
+    WEB --> CTX
+    IMG --> CTX
+    VOICE --> ROUTER
+    CTX --> GEN["Nemotron answer generation"]
+    GEN -. "Fallback" .-> OA["OpenAI"]
+    GEN --> RESP["Answer + sources"]
+    OA --> RESP
+    RESP --> UI
+    UI --> TTS["Text-to-speech"]
+```
+
+[Repository and implementation](https://github.com/chanduchowdary8978/Chandu-MediGuide-Agent)
+
+<sub>Educational assistant prototype only; not a medical diagnostic system.</sub>
+
+### C. Distributed Fraud Detection — LocalSGD training system
+
+**PyTorch · FastAPI · Docker · experiment automation · network simulation**
+
+```mermaid
+flowchart TD
+    DATA["Payment dataset"] --> SPLIT["Partition into 5 simulated workers"]
+    SPLIT --> W1["Worker 1"]
+    SPLIT --> W2["Worker 2"]
+    SPLIT --> W3["Worker 3"]
+    SPLIT --> W4["Worker 4"]
+    SPLIT --> W5["Worker 5"]
+    W1 --> LOCAL["Local model updates"]
+    W2 --> LOCAL
+    W3 --> LOCAL
+    W4 --> LOCAL
+    W5 --> LOCAL
+    LOCAL --> NET["Configurable synchronization<br/>and network simulation"]
+    NET --> AGG["Coordinator / aggregation"]
+    AGG --> MODEL["Updated global model"]
+    MODEL --> SERVE["FastAPI prediction service"]
+    SERVE --> CLIENT["Prediction client"]
+    NET --> METRICS["Communication + system metrics"]
+```
+
+The project compares centralized training and LocalSGD with configurable synchronization intervals, network topologies, communication-cost analysis, experiment reports and Dockerized serving.
+
+[Repository, experiments and API](https://github.com/chanduchowdary8978/Distributed-Fraud-Detection-using-LocalSGD-PyTorch)
+
+<sub>Workers and network conditions are simulated in the project; this is not a physical multi-machine deployment.</sub>
+
+### D. AdaLocalSGD — communication vs accuracy experiments
+
+**PyTorch · Local SGD · FedAvg · FedProx · SCAFFOLD · FedNova**
+
+The framework studies how synchronization policy changes the trade-off between model quality and communication rounds across IID and Non-IID partitions.
+
+```mermaid
+flowchart LR
+    CFG["Experiment config"] --> DATA["Dataset + partition"]
+    DATA --> WORKERS["Simulated workers"]
+    WORKERS --> METHODS["SGD / LocalSGD / AdaLocalSGD<br/>FedAvg / FedProx / SCAFFOLD / FedNova"]
+    METHODS --> TRAIN["Training runs<br/>multiple seeds"]
+    TRAIN --> LOG["Accuracy / rounds / timing"]
+    LOG --> STATS["Statistical analysis"]
+    STATS --> PLOTS["Plots + CSV + reports"]
+```
+
+**Actual experiment artifacts from the repository:**
+
+<div align="center">
+
+**Method comparison — accuracy**
+
+<img src="https://raw.githubusercontent.com/chanduchowdary8978/AdaLocalSGD-Communication-Efficient-Distributed-Training/main/plots/pub_method_comparison_accuracy.png" width="88%" alt="AdaLocalSGD method comparison accuracy chart"/>
+
+**Method comparison — communication rounds**
+
+<img src="https://raw.githubusercontent.com/chanduchowdary8978/AdaLocalSGD-Communication-Efficient-Distributed-Training/main/plots/pub_method_comparison_comm_rounds.png" width="88%" alt="AdaLocalSGD communication rounds chart"/>
+
+**Scalability — IID and Non-IID**
+
+<img src="https://raw.githubusercontent.com/chanduchowdary8978/AdaLocalSGD-Communication-Efficient-Distributed-Training/main/plots/pub_scalability_speedup_iid.png" width="43%" alt="IID scalability speedup"/>
+<img src="https://raw.githubusercontent.com/chanduchowdary8978/AdaLocalSGD-Communication-Efficient-Distributed-Training/main/plots/pub_scalability_efficiency_noniid.png" width="43%" alt="Non-IID scalability efficiency"/>
+
+</div>
+
+[Browse all plots](https://github.com/chanduchowdary8978/AdaLocalSGD-Communication-Efficient-Distributed-Training/tree/main/plots) · [Inspect result tables](https://github.com/chanduchowdary8978/AdaLocalSGD-Communication-Efficient-Distributed-Training/tree/main/results) · [Source code](https://github.com/chanduchowdary8978/AdaLocalSGD-Communication-Efficient-Distributed-Training)
+
+<sub>Important: workers are simulated inside one process. Communication rounds are algorithmic synchronization counts, not measured physical network traffic.</sub>
+
+### E. CppML — C++20 numerical computing with CUDA
+
+**C++20 · CUDA · CMake · Google Benchmark · pybind11**
+
+```mermaid
+flowchart TD
+    API["C++20 public API"] --> OPS["Numerical operations"]
+    OPS --> CPU["CPU backend"]
+    OPS --> CUDA["CUDA backend"]
+    OPS --> MODELS["ML models + solvers"]
+    MODELS --> PY["Python bindings<br/>pybind11"]
+    CPU --> BENCH["Benchmarks + tests"]
+    CUDA --> BENCH
+```
+
+Implemented components include contiguous matrix/vector structures, matrix-vector operations, batch-gradient-descent linear regression, Householder QR least squares, a one-sided Jacobi pseudoinverse, metrics and CPU/CUDA/AUTO execution.
+
+**Selected benchmark evidence**
+
+| Workload | CPU | CUDA | CUDA speedup |
+|---|---:|---:|---:|
+| 2,048 × 16, 50 epochs | 5.188 ms | 2.831 ms | 1.83× |
+| 4,096 × 32, 20 epochs | 7.054 ms | 2.328 ms | 3.03× |
+| 8,192 × 32, 20 epochs | 14.284 ms | 4.394 ms | 3.25× |
+
+The benchmark also shows why GPU acceleration is not automatic: for the smallest tested workloads, launch and transfer overhead can outweigh parallel execution benefits.
+
+[Repository, source, tests and benchmark methodology](https://github.com/chanduchowdary8978/CppML)
+
+### F. Applied ML — reliability and decision-making
+
+**Uncertainty-aware cardiovascular risk**
+- Probability calibration and Brier-score analysis.
+- Bootstrap prediction uncertainty.
+- Cost-sensitive threshold optimization.
+- Robustness checks under noise and distribution shift.
+- Decision policy includes a defer option for uncertain predictions.
+
+[Code and reported results](https://github.com/chanduchowdary8978/Uncertainty-Aware-Cardiovascular-Risk-Decision-System)
+
+**Diabetes risk prediction**
+- Imbalance-aware modeling and PR-AUC evaluation.
+- Optuna hyperparameter tuning.
+- Platt/isotonic calibration and threshold selection.
+- SHAP interpretation, subgroup checks and robustness analysis.
+
+[Code and reported results](https://github.com/chanduchowdary8978/Diabetes-Risk-Prediction)
+
+**Thermal throttling prediction**
+- HWiNFO telemetry ingestion and schema alignment.
+- Time lags, rolling windows and trend features.
+- XGBoost classification for throttling and regression for CPU temperature.
+
+[Code, notebook and reported metrics](https://github.com/chanduchowdary8978/Performance-Aware-Thermal-Throttling-Prediction-using-System-Telemetry)
+
+---
+
+## 04 / Technical toolkit
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,cpp,c,pytorch,tensorflow,sklearn,fastapi,docker,linux,git,postgres,aws&perline=6" alt="Technology icons"/>
+
+</div>
+
+| Engineering area | Tools and concepts |
+|---|---|
+| AI / LLM applications | LangChain, LangGraph, RAG, embeddings, vector retrieval, tool orchestration, multimodal workflows |
+| Machine learning | PyTorch, scikit-learn, XGBoost, LightGBM, TensorFlow/Keras |
+| Evaluation | Cross-validation, ROC-AUC, PR-AUC, calibration, uncertainty, SHAP, robustness |
+| Backend / integration | Python, FastAPI, REST APIs, PostgreSQL, SQLite |
+| Data / cloud | Qdrant, Pinecone, Amazon S3 |
+| Systems | C++20, CUDA, Docker, Linux, CMake, pybind11 |
+| Optimization | Gradient methods, Newton and quasi-Newton methods, LocalSGD, federated optimization |
+
+## 05 / More work
+
+- [Working on Gradients of ML](https://github.com/chanduchowdary8978/Working-On-Gradients-of-ML) — notebook series on gradient, constrained, proximal, Newton, quasi-Newton and adaptive optimization methods.
+- [Convex Optimization — Math Essentials for Linear Models](https://github.com/chanduchowdary8978/Convex-Optimization-Math-Essentials-for-Linear-Models) — optimization experiments for linear/logistic models, regularization and feature engineering.
+- [Hyperparameter Optimization Playground](https://github.com/chanduchowdary8978/HyperParameter-Optimisation) — Streamlit interface for model selection, tuning and visualization.
+- [LSTM Weather Prediction](https://github.com/chanduchowdary8978/LSTM-Weather-Prediction) — time-series forecasting with LSTM networks.
+
+## 06 / Education
+
+**M.Tech — Mathematics and Computing**  
+National Institute of Technology, Jalandhar · 2025–2027 (expected)
+
+**Machine Learning Internship**  
+ISRO — SDSC SHAR
+
+**GATE 2026**  
+All India Rank: 8074
+
+---
+
+## 07 / GitHub activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=chanduchowdary8978&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub profile statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chanduchowdary8978&layout=compact&hide_border=true&theme=transparent" alt="Most used languages"/>
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=chanduchowdary8978&hide_border=true&theme=transparent" alt="GitHub contribution streak"/>
+
+</div>
 
 ---
 
 <div align="center">
 
-[Portfolio](https://chanduchowdary8978.github.io/BonduChandu/) · [LinkedIn](https://www.linkedin.com/in/chandu-chowdary-bondu/) · [Email](mailto:chanduchowdary8978@gmail.com)
+### Interested in building AI that works beyond the demo.
 
-*Applied AI · Systems thinking · Engineering execution*
+**AI Engineer · Applied AI · LLM Engineer · ML Engineer · Forward Deployed Engineer**
+
+[LinkedIn](https://www.linkedin.com/in/chandu-chowdary-bondu/) · [Portfolio](https://chanduchowdary8978.github.io/Chandu_Portfolio/) · [Email](mailto:chanduchowdary8978@gmail.com)
 
 </div>
