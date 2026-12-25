@@ -1,16 +1,30 @@
-<!-- Profile README: evidence-first, visual portfolio -->
+<!-- BONDU CHANDU | Engineering portfolio | Evidence-first profile -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:111827,50:1d4ed8,100:06b6d4&text=CHANDU%20CHOWDARY&fontColor=ffffff&fontSize=42&fontAlignY=48&desc=AI%20ENGINEERING%20%7C%20ML%20SYSTEMS%20%7C%20FORWARD%20DEPLOYED%20ENGINEERING&descAlignY=72&descSize=13" width="100%" alt="Chandu Chowdary — AI Engineering, ML Systems and Forward Deployed Engineering"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:111827,50:1d4ed8,100:06b6d4&text=BONDU%20CHANDU&fontColor=ffffff&fontSize=42&fontAlignY=48&desc=AI%20ENGINEERING%20%7C%20ML%20SYSTEMS%20%7C%20FORWARD%20DEPLOYED%20ENGINEERING&descAlignY=72&descSize=13" width="100%" alt="BONDU CHANDU — AI Engineering, ML Systems and Forward Deployed Engineering"/>
 
 <a href="https://www.linkedin.com/in/chandu-chowdary-bondu/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:chanduchowdary8978@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://chanduchowdary8978.github.io/Chandu_Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Explore-111827?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
 
-**AI Engineer · Applied ML · ML Systems · Forward Deployed Engineer**
+# BONDU CHANDU
 
-*I take problems from data and model design to integrated, observable, working software.*
+**AI ENGINEERING · APPLIED ML · LLM SYSTEMS · PERFORMANCE ENGINEERING**
+
+*I build AI systems end to end — from data pipelines and model workflows to APIs, evaluation, and deployment.*
+
+**M.Tech Mathematics & Computing · NIT Jalandhar · ISRO SDSC SHAR — ML Internship**
+
+<table>
+<tr>
+<td align="center"><strong>AI APPLICATIONS</strong><br/>RAG · Agents · Multimodal workflows</td>
+<td align="center"><strong>ML ENGINEERING</strong><br/>Training · Evaluation · Calibration</td>
+<td align="center"><strong>SYSTEMS</strong><br/>FastAPI · C++20 · CUDA · Cloud</td>
+</tr>
+</table>
+
+<a href="#selected-engineering-work">EXPLORE ENGINEERING WORK ↓</a>
 
 </div>
 
@@ -18,7 +32,7 @@
 
 ## 01 / Engineering profile
 
-I am pursuing an **M.Tech in Mathematics and Computing at NIT Jalandhar**. My work combines applied machine learning, LLM application engineering, backend development, and performance-aware computing.
+**BONDU CHANDU** is an M.Tech student in Mathematics and Computing at **NIT Jalandhar** with an ML internship background at **ISRO — SDSC SHAR**. My work spans applied machine learning, LLM application engineering, backend systems, and performance-aware computing.
 
 I am most interested in the complete engineering path:
 
@@ -50,7 +64,11 @@ These are measured results documented in the linked repositories. They are proje
 
 ---
 
-## 03 / Selected systems — architecture and implementation
+## 03 / Selected engineering work — architecture and implementation
+
+The projects below are presented as engineering case studies: each connects a real implementation to its architecture, technical decisions, and available evidence. Start with the system diagram, inspect the repository, then review the reported results and limitations.
+
+<a id="selected-engineering-work"></a>
 
 ### A. ChanduRAGSearcher — document intelligence system
 
@@ -288,24 +306,36 @@ All India Rank: 8074
 
 ---
 
-## 07 / GitHub activity
+## 07 / Engineering approach
 
-<div align="center">
+I optimize for systems that can be inspected, tested, and improved — not screenshots that only look convincing.
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=chanduchowdary8978&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub profile statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chanduchowdary8978&layout=compact&hide_border=true&theme=transparent" alt="Most used languages"/>
+```mermaid
+flowchart LR
+    P["Problem framing"] --> D["Data + system design"]
+    D --> B["Build + integrate"]
+    B --> E["Evaluate + stress-test"]
+    E --> S["Ship + observe"]
+    S --> I["Iterate from evidence"]
+    I --> D
+```
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=chanduchowdary8978&hide_border=true&theme=transparent" alt="GitHub contribution streak"/>
-
-</div>
+| What I value | How it appears in my work |
+|---|---|
+| **Evidence over claims** | Benchmarks, experiment plots, metrics, source code and reproducible result files |
+| **Engineering trade-offs** | CPU vs CUDA overhead, retrieval filters, provider fallback and deployment boundaries |
+| **Reliable ML** | Calibration, uncertainty, class imbalance, robustness and threshold analysis |
+| **End-to-end ownership** | Data ingestion, model workflows, APIs, storage, serving and observability |
 
 ---
 
 <div align="center">
 
-### Interested in building AI that works beyond the demo.
+### BONDU CHANDU
 
-**AI Engineer · Applied AI · LLM Engineer · ML Engineer · Forward Deployed Engineer**
+**Building AI systems that work beyond the demo.**
+
+**AI Engineer · Applied AI Engineer · LLM Engineer · ML Engineer · Forward Deployed Engineer**
 
 [LinkedIn](https://www.linkedin.com/in/chandu-chowdary-bondu/) · [Portfolio](https://chanduchowdary8978.github.io/Chandu_Portfolio/) · [Email](mailto:chanduchowdary8978@gmail.com)
 
