@@ -4,7 +4,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:050816,35:101B3D,70:123B65,100:00B8A9&text=BONDU%20CHANDU&fontColor=FFFFFF&fontSize=58&fontAlignY=42&desc=AI%20ENGINEER%20%20%7C%20%20ML%20SYSTEMS%20%20%7C%20%20FDE&descSize=17&descAlignY=65" width="100%" alt="BONDU CHANDU — AI Engineer, ML Systems and Forward Deployed Engineering"/>
 
-<a href="https://chanduchowdary8978.github.io/Chandu_Portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-ENTER-00B8A9?style=for-the-badge&labelColor=050816" alt="Portfolio"/></a>
+<a href="https://chanduchowdary8978.github.io/BonduChandu/"><img src="https://img.shields.io/badge/PORTFOLIO-ENTER-00B8A9?style=for-the-badge&labelColor=050816" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/chandu-chowdary-bondu/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&labelColor=050816" alt="LinkedIn"/></a>
 <a href="mailto:chanduchowdary8978@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&labelColor=050816" alt="Email"/></a>
 
@@ -204,7 +204,7 @@ Compares synchronization strategies across IID / Non-IID settings, with multi-se
 
 *From model workflows to production-minded systems.*
 
-<a href="https://chanduchowdary8978.github.io/Chandu_Portfolio/"><img src="https://img.shields.io/badge/OPEN_PORTFOLIO-00B8A9?style=for-the-badge&labelColor=050816" alt="Open portfolio"/></a>
+<a href="https://chanduchowdary8978.github.io/BonduChandu/"><img src="https://img.shields.io/badge/OPEN_PORTFOLIO-00B8A9?style=for-the-badge&labelColor=050816" alt="Open portfolio"/></a>
 
 <a href="https://www.linkedin.com/in/chandu-chowdary-bondu/">LINKEDIN</a> &nbsp;·&nbsp; <a href="mailto:chanduchowdary8978@gmail.com">EMAIL</a> &nbsp;·&nbsp; <a href="https://github.com/chanduchowdary8978">GITHUB</a>
 
